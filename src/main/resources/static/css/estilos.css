@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    color: #893ce7;
+}
+
+a {
+    color: #333;
+}
+
+.mensaje-error {
+    color: red;
+}
